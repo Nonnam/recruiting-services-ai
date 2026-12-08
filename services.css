@@ -60,12 +60,12 @@ h1{font-size:clamp(2.65rem,11vw,4rem)}
 .logo b{width:26px;height:26px;margin-right:5px}
 }
 
-.top-nav{display:flex;gap:22px;align-items:center}
+.top-nav{display:flex;gap:10px;align-items:center}
 .top-nav a{text-decoration:none}
 .top-nav a:hover,.top-nav [aria-current]{text-decoration:underline;text-underline-offset:5px}
 .related{margin-top:16px;display:inline-block;text-underline-offset:4px;font-weight:650}
 .subline{color:var(--fine);margin-top:16px;max-width:65ch}
-@media(max-width:545px){.top-nav{gap:11px}
+@media(max-width:545px){.top-nav{gap:5px}
 .top .logo{white-space:nowrap;font-size:.86rem}
 .top{gap:8px}
 .top-nav a{white-space:nowrap;font-size:.72rem}
