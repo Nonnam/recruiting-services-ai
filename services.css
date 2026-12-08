@@ -24,6 +24,7 @@ h2{font-size:clamp(2.5rem,5vw,4.35rem)}
 .cta.light:hover{background:#dddddd}
 .arrow{font-size:1.2em;line-height:1}
 .index{padding:31px;background:var(--panel);border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;min-height:325px}
+.recruiting-areas{align-self:start;justify-content:flex-start;min-height:0}
 .index-top{display:flex;justify-content:space-between;gap:10px}
 .index ul{padding:0;margin:20px 0 0;list-style:none}
 .index li{display:flex;align-items:baseline;gap:13px;border-top:1px solid #b8b8b8;padding:12px 0;font:clamp(1.05rem,2.4vw,1.8rem)/1.2 Georgia,serif}
