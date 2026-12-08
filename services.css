@@ -105,7 +105,6 @@ h1{font-size:clamp(2.65rem,11vw,4rem)}
 .work-example dd { margin: .25rem 0 0; color: var(--fine); }
 .work-example .method { margin-top: 1.25rem; }
 .contact-grid { align-items: center; }
-.contact .contact-route { font-size: 1.04rem; max-width: 43ch; }
 @media (max-width: 700px) {
   .work-example dl { grid-template-columns: 1fr; gap: .85rem; }
 }
